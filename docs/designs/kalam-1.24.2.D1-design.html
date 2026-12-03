@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalam 1.24.2.D1 — remove the Clocks tab</title>
+<style>
+  :root{--accent:#B45309;--ink:#1B1B1F;--mute:#5F6068;--line:#D5D6DC;--paper:#fff;--page:#F3F3F6;
+    --band:#E9EEF9;--band-ink:#123472;--gone:#FBE3DD;--gone-ink:#993C1D;--new:#E1F5EE;--good:#0F6E56;--rk:#993C1D;--rk-bg:#FAECE7}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{padding:22px 28px 6px}
+  h1{margin:0;font-size:22px}
+  header p{margin:6px 0 0;color:var(--mute);max-width:900px}
+  .frames{display:flex;flex-wrap:wrap;gap:30px 26px;padding:22px 28px 30px;align-items:flex-start}
+  figure{margin:0;width:312px}
+  figcaption{margin-top:10px;font-size:13px;color:var(--mute)}
+  figcaption b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+  .phone{width:312px;height:620px;border:6px solid #23232A;border-radius:30px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
+  .status{height:22px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 14px;font-size:11px;color:var(--mute)}
+  .top{display:flex;justify-content:space-between;align-items:center;padding:8px 14px 2px;font-weight:600;font-size:15px}
+  .tabs{display:flex;border-bottom:1px solid var(--line)}
+  .tabs div{flex:1;text-align:center;padding:8px 0 6px;color:var(--mute);font-size:14px;border-bottom:2.5px solid transparent;white-space:nowrap}
+  .tabs .on{color:var(--ink);font-weight:600;border-bottom-color:var(--accent)}
+  .tabs .gone{background:var(--gone);color:var(--gone-ink);text-decoration:line-through}
+  .body{flex:1;overflow:hidden;padding:10px 12px;font-size:12.5px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin:6px 0}
+  .rk{border-color:var(--rk);background:var(--rk-bg)}
+  .row{display:flex;justify-content:space-between;gap:6px}
+  .sub{color:var(--mute);font-size:11.5px}
+  .tag{display:inline-block;font-size:10.5px;font-weight:700;border-radius:999px;padding:1px 8px;margin-bottom:6px}
+  .tag.before{background:var(--gone);color:var(--gone-ink)}
+  .tag.after{background:var(--new);color:var(--good)}
+  .acc{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;display:flex;justify-content:space-between;font-weight:600}
+  .acc.open{display:block}
+  .acc.open .hd{display:flex;justify-content:space-between}
+  .in{font-weight:400;font-size:12px;margin-top:8px}
+  .btn{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:600;font-size:12px;margin:4px 4px 0 0}
+  .btn.fill{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn.gone{background:var(--gone);color:var(--gone-ink);text-decoration:line-through;border-color:var(--gone)}
+  .hl{outline:2px dashed var(--good);outline-offset:3px;border-radius:8px;padding:6px}
+  .note{margin:0 28px 30px;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:12px;max-width:1300px}
+  .note h2{margin:0 0 6px;font-size:15px}
+  .note ol{margin:0;padding-left:20px}
+  .note li{margin:3px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Kalam — design 1.24.2.D1: remove the Clocks tab</h1>
+  <p>Repository <b>krishnabhunia/kalam-android-apk</b>. The clock now lives in Global Clock, so Kalam drops its 4th tab. Day, Week and Match are unchanged.</p>
+</header>
+
+<div class="frames">
+
+<figure>
+  <div class="phone">
+    <div class="status"><span>23:45</span><span>▲ ▮▮▮ 76%</span></div>
+    <div class="top"><span>📍 Pune ▾</span><span>⚙</span></div>
+    <span class="tag before" style="margin:4px 14px">BEFORE · 1.24.2</span>
+    <div class="tabs"><div class="on">Day</div><div>Week</div><div>Match</div><div class="gone">Clocks</div></div>
+    <div class="body">
+      <div class="sub">Thursday, 03 Dec 2026 · 17 Agrahayan 1433</div>
+      <div class="card"><div class="row"><b>Sunrise</b><span>06:52</span></div><div class="row"><b>Sunset</b><span>17:58</span></div></div>
+      <div class="card rk"><div class="row"><b>Rahu Kalam</b><span>13:42 – 15:05</span></div></div>
+      <div class="card"><div class="row"><b>Yamagandam</b><span>06:52 – 08:15</span></div></div>
+      <div class="card"><div class="row"><b>Gulika Kalam</b><span>09:39 – 11:02</span></div></div>
+    </div>
+  </div>
+  <figcaption><b>1 · Today: four tabs</b>The struck-through Clocks tab is what goes. The Day tab times shown are placeholders.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone">
+    <div class="status"><span>23:45</span><span>▲ ▮▮▮ 76%</span></div>
+    <div class="top"><span>📍 Pune ▾</span><span>⚙</span></div>
+    <span class="tag after" style="margin:4px 14px">AFTER · next release</span>
+    <div class="tabs"><div class="on">Day</div><div>Week</div><div>Match</div></div>
+    <div class="body">
+      <div class="sub">Thursday, 03 Dec 2026 · 17 Agrahayan 1433</div>
+      <div class="card"><div class="row"><b>Sunrise</b><span>06:52</span></div><div class="row"><b>Sunset</b><span>17:58</span></div></div>
+      <div class="card rk"><div class="row"><b>Rahu Kalam</b><span>13:42 – 15:05</span></div></div>
+      <div class="card"><div class="row"><b>Yamagandam</b><span>06:52 – 08:15</span></div></div>
+      <div class="card"><div class="row"><b>Gulika Kalam</b><span>09:39 – 11:02</span></div></div>
+    </div>
+  </div>
+  <figcaption><b>2 · Three tabs, each a third of the width</b>Day · Week · Match, as before the Clocks tab was added. If Kalam was last left on Clocks, it now opens on Day.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone">
+    <div class="status"><span>23:46</span><span>▲ ▮▮▮ 76%</span></div>
+    <div class="top"><span>← Settings</span><span></span></div>
+    <div class="body">
+      <span class="tag after">CHANGED · Clock backup (question 1)</span>
+      <div class="acc"><span>Display</span><span>▸</span></div>
+      <div class="acc"><span>Alerts</span><span>▸</span></div>
+      <div class="acc open">
+        <div class="hd"><span>Location</span><span>▾</span></div>
+        <div class="in">Saved places · current location (unchanged)</div>
+        <div class="in hl">
+          <b>Clock backup</b>
+          <div class="sub" style="margin:4px 0">Clocks have moved to the <b>Global Clock</b> app. Save your Kalam clocks to a file, then restore that file in Global Clock.</div>
+          <span class="btn fill">Back up clocks</span><span class="btn gone">Restore clocks</span>
+        </div>
+      </div>
+      <div class="acc"><span>Match</span><span>▸</span></div>
+      <div class="acc"><span>App updates</span><span>▸</span></div>
+      <div class="acc"><span>Logs</span><span>▸</span></div>
+    </div>
+  </div>
+  <figcaption><b>3 · Settings → Clock backup kept for moving clocks</b>"Back up clocks" stays so any clocks still in Kalam can be moved to Global Clock. "Restore clocks" goes, because Kalam can no longer show clocks. The dashed outline only marks the change for this design.</figcaption>
+</figure>
+
+</div>
+
+<div class="note">
+  <h2>Behaviour</h2>
+  <ol>
+    <li>The tab bar shows Day, Week and Match. The Clocks screen, clock weather downloads and clock sort/group code are removed from Kalam.</li>
+    <li>Place search used by Location and Match is kept; it shared code with the clocks.</li>
+    <li>Clocks already saved inside Kalam are left untouched in storage (question 2), so "Back up clocks" still has them.</li>
+    <li>Settings stay compatible: the stored settings fields used by clocks are kept in place and simply ignored, because Kalam's settings format is append-only.</li>
+  </ol>
+</div>
+</body>
+</html>

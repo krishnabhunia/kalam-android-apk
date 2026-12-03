@@ -1,5 +1,11 @@
 # Keep clocks across uninstall and reinstall
 
+> **Update (design kalam-1.24.2.D1):** Kalam no longer shows clocks; they moved to the
+> Global Clock app. Kalam keeps **Settings → Clock backup → Back up clocks** so clocks still
+> stored here can be moved: back up in Kalam, then choose **Restore clocks** in Global Clock.
+> Kalam's own Restore clocks button was removed. Clocks already stored in Kalam are kept.
+> The steps below describe the earlier behaviour.
+
 Android removes private app storage on uninstall unless the operating system
 offers to retain it and the user chooses that option. Kalam already enables
 Android Auto Backup, but backup timing, device settings, restore eligibility,
