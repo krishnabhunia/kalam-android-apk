@@ -374,3 +374,14 @@ Persistence quartet applies where marked ⟳: act → verify → kill+reopen →
 | D-A-11 | Download kept | Settings → App updates → Download → tap Check GitHub for updates again | "Install" is still offered for the verified version |
 | D-A-12 | Android 9 updater | On an API 28 phone with a permanently signed Kalam, download a newer same-key release | Install opens Android's installer (no "different signing key" error) |
 | D-A-13 | UNDO restores default | Make a saved place the Default, delete it, tap UNDO | The place is back and is the Default again |
+
+## Clocks moved to Global Clock (design kalam-1.24.2.D1)
+
+| SrNo. | Check | Steps | Pass condition |
+| --- | --- | --- | --- |
+| D-GC3-1 | Three tabs | Install over the current Kalam and open it | Tab bar shows Day, Week, Match, each a third of the width; no Clocks tab |
+| D-GC3-2 | Last tab was Clocks | Before updating, leave Kalam on Clocks; update; open | Opens on Day without a crash |
+| D-GC3-3 | Back up still works | Settings → Location → Clock backup → Back up clocks → save | File saved; message points to Global Clock |
+| D-GC3-4 | File restores in Global Clock | Global Clock → Restore clocks → pick that file | Same clocks, aliases and order as before |
+| D-GC3-5 | No restore in Kalam | Open Settings → Clock backup | Only "Back up clocks"; no "Restore clocks" |
+| D-GC3-6 | Rest of Kalam | Day, Week, Match, saved places, alarms | Behave as before |

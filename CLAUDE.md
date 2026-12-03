@@ -11,6 +11,12 @@ installable main/manual artifacts use the protected android-signing environment
 and permanent key, never a fresh runner debug key. The legacy notes below are historical where these user
 instructions or the current implementation supersede them.
 
+## 3 December 2026 — Clocks moved out
+The Clocks tab moved to the Global Clock app (`krishnabhunia/global-android-clock-temperature`).
+Kalam's tabs are Day, Week and Match. Settings → Clock backup keeps "Back up clocks" only so
+stored clocks can be moved; do not re-add a Clocks tab or clock restore here. Stored clock data
+and settings fields stay in place. Design: `docs/designs/kalam-1.24.2.D1-design.html`.
+
 ## 9 October 2026 user override
 The user explicitly requested implementation and a PR to match the traditional
 calendar followed in Midnapore (9 October = 21 Ashwin 1433). This supersedes the

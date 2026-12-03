@@ -82,7 +82,7 @@ object NavRules {
     fun historyBack(origin: Screen): Screen =
         if (origin == Screen.MAIN) Screen.MAIN else Screen.SETTINGS
 }
-enum class Tab { DAY, WEEK, MATCH, CLOCKS }
+enum class Tab { DAY, WEEK, MATCH }   // Clocks moved to Global Clock (GC3, design kalam-1.24.2.D1)
 
 val HM: DateTimeFormatter = DateTimeFormatter.ofPattern("HH:mm")
 
@@ -254,7 +254,6 @@ fun MainScaffold(s: Settings, f: Fonts, place: Place, tab: Tab, today: LocalDate
             Tab.DAY -> DayTab(s, f, place, today)
             Tab.WEEK -> WeekTab(s, f, place, today)
             Tab.MATCH -> MatchTab(s, f, onHistory)
-            Tab.CLOCKS -> ClocksTab(s, f)   // K51
         }
     }
 }

@@ -1,3 +1,13 @@
+## 3 December 2026 — Clocks tab moved to Global Clock (design kalam-1.24.2.D1)
+
+- Remove the Clocks tab; the tab bar is Day, Week and Match. Clocks now live in the
+  Global Clock app (`krishnabhunia/global-android-clock-temperature`).
+- Remove the Clocks screen and its clock weather, air-quality and time-zone downloads.
+- Settings → Clock backup keeps only "Back up clocks", with a note pointing to Global Clock;
+  "Restore clocks" is removed. Clocks already stored in Kalam are kept so they can still be
+  backed up. Place search, saved places, Day, Week, Match and alarms are unchanged.
+- Stored settings fields used by clocks are kept and ignored (settings stay compatible).
+
 ## 13 October 2026 — one final workflow artifact
 
 - Set the explicit ZIP name on both uploads so the signed ZIP replaces the
